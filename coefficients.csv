@@ -1,0 +1,17 @@
+model,term,coefficient
+Simple,intercept,2512254.2639593435
+Simple,area,425.72984193878284
+Multiple,intercept,260032.35760741215
+Multiple,area,235.9688045413957
+Multiple,bedrooms,76778.7016343784
+Multiple,bathrooms,1094444.7861005957
+Multiple,stories,407476.59498491115
+Multiple,parking,224841.91327662673
+Multiple,mainroad_yes,367919.9476795722
+Multiple,guestroom_yes,231610.0371756495
+Multiple,basement_yes,390251.17618109327
+Multiple,hotwaterheating_yes,684649.8853387912
+Multiple,airconditioning_yes,791426.7358431868
+Multiple,prefarea_yes,629890.5653133605
+Multiple,furnishingstatus_semi-furnished,-126881.81758510851
+Multiple,furnishingstatus_unfurnished,-413645.062228222

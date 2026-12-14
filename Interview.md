@@ -1,0 +1,10 @@
+# Linear regression · Interview revision
+
+1. **What assumptions does linear regression make?** The average outcome follows a linear equation in the coefficients. Errors should average zero for each input combination. Standard inference assumes independent errors with equal variance. Normal errors help with exact small-sample tests. Predictors must have no perfect linear dependence for unique coefficients.
+2. **How do you interpret a coefficient?** It is the change in predicted output for a one-unit increase in that input, keeping the others fixed. Here, increasing area by one unit adds about 236 price units when the other inputs stay fixed.
+3. **What does R² mean?** It compares squared prediction errors with the errors from always using the evaluation set mean. A score of 1 is perfect, 0 matches that baseline and a negative score is worse. Here 0.653 means about 65.3% less squared error than that baseline.
+4. **When would you prefer MSE over MAE?** Use MSE when large mistakes are especially costly. A 4-unit error contributes 16 to the squared error and 4 to the absolute error. MAE is easier to explain in price units.
+5. **How do you detect multicollinearity?** Check correlations between predictors and calculate the variance inflation factor (VIF) for each. A high VIF means other inputs can predict that input well, making individual coefficients less stable.
+6. **Simple vs multiple regression?** Simple regression uses one input, such as the house area. Multiple regression uses two or more, such as area and bedrooms. Both predict one numeric output here.
+7. **Can linear regression classify?** A threshold can turn a score into a class, but linear regression can predict values outside 0 to 1. Logistic regression is usually better for a yes/no outcome.
+8. **What if assumptions fail?** A curved relationship can cause systematic errors. Unequal error variance can make standard confidence intervals unreliable. Check residuals against fitted values for curves or a widening spread, then adjust the model or uncertainty estimates.
